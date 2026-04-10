@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #00AE8D;
+  --color-brand-blue: #00BAC3;
+  --color-brand-orange: #FF9E18;
+  --color-brand-pink: #E81F76;
+  --color-brand-dark: #3D4543;
+  --color-brand-light: #F3F4F6;
+}
+
+body {
+  background-color: var(--color-brand-light);
+  color: var(--color-brand-dark);
+}
